@@ -41,7 +41,7 @@ switch (_action) do {
     case "turnLeft": {_isOn && _isWhole && {_boom > BOOM_LOW - 0.01} && {_turn > CRANE_LEFT + 0.001}};
     case "turnRight": {_isOn && _isWhole && {_boom > BOOM_LOW - 0.01} && {_turn < CRANE_RIGHT - 0.001}};
     case "turnStop": {_isOn && {abs (_turn - (_vehicle getVariable [QGVAR(turnTo), 0])) > 0.001}};
-    case "boomUp": {_isOn && _isWhole && {_boom < 0.999}};
+    case "boomUp": {_isOn && _isWhole && _boom < 0.999};
     case "boomDown": {_isOn && _isWhole && {_boom > BOOM_LOW + 0.001}};
     case "boomStop": {_isOn && {abs (_boom - (_vehicle getVariable [QGVAR(boomTo), 0])) > 0.001}};
     default {false};

@@ -41,7 +41,7 @@ if (_isDown && {_error select 2 < 0.02}) exitWith {};
 // be to the side too, but then it comes closer
 private _lag = vectorMagnitude [_error select 0, _error select 1, 0];
 private _isTurning = abs ((_vehicle animationSourcePhase "crane_turn") - (_vehicle getVariable [QGVAR(turnTo), 0])) > 0.001;
-if (_isTurning && {_lag > CAUGHT_LAG} && {_lag > (_load getVariable [QGVAR(lag), 0])} && {time > (_load getVariable [QGVAR(caughtAt), -1]) + 1}) then {
+if (_isTurning && _lag > CAUGHT_LAG && {_lag > (_load getVariable [QGVAR(lag), 0])} && {time > (_load getVariable [QGVAR(caughtAt), -1]) + 1}) then {
     _load setVariable [QGVAR(caughtAt), time];
     private _crew = crew _vehicle select {alive _x};
     if (_crew isNotEqualTo []) then {[_vehicle, _crew select 0, "turnStop"] call FUNC(request)};
