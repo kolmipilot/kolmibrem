@@ -2,7 +2,7 @@
 
 Versions follow `major.minor.patch`.
 
-## 1.0.0 - unreleased
+## 1.0.0 - 2027-01-01
 
 First release.
 

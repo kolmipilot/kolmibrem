@@ -24,7 +24,7 @@
     <b>Requires <a href="https://github.com/CBATeam/CBA_A3/releases/latest">CBA A3</a></b>. Works with and without <a href="https://github.com/acemod/ACE3/releases/latest">ACE3</a>
 </p>
 
-**kolmipilot's BREM-1** adds the BREM-1 to Arma 3, the armoured recovery vehicle on the T-72 chassis that lifts, winches, tows and repairs damaged vehicles, for OPFOR. The model is made from scratch.
+**kolmipilot's BREM-1** adds the BREM-1 to Arma 3, the armoured recovery vehicle on the T-72 chassis that lifts, winches, tows and repairs damaged vehicles, for OPFOR. The model is made from scratch. Get it on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3868170441).
 
 The vehicle is also part of [kolmipilot's Combat Engineering Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=3865304707), a pack of four vehicles. You need either the pack or this mod, not both.
 

@@ -43,3 +43,5 @@ Adds the BREM-1 for OPFOR, the armoured recovery vehicle on the T-72 chassis. Li
 [h2]Credits and license[/h2]
 Model and textures by kolmipilot.
 Licensed under APL-ND. Do not reupload.
+
+AI was used in the making of this mod.
