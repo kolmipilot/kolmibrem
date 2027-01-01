@@ -33,6 +33,6 @@ Work follows [[SPECIFICATION]]. A task is ticked only after it has been checked,
 
 - [x] English and Polish texts, README, guide, changelog and Workshop description (2027-01-01).
 - [ ] Approve the name and `SPECIFICATION.md` (kolmipilot).
-- [x] Create the GitHub repository `kolmipilot/kolmibrem` and push to it. Private until kolmipilot says otherwise (2027-01-01).
+- [x] Create the GitHub repository `kolmipilot/kolmibrem` and push to it. Public since 2027-01-01.
 - [x] Steam Workshop item 3868170441, with the link in the README and in the pack (2027-01-01).
 - [ ] Replace the first test build on the Workshop with the release 1.0.0 (kolmipilot).
