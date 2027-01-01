@@ -1,0 +1,26 @@
+name = "kolmipilot's BREM-1"
+author = "kolmipilot"
+prefix = "kolmibrem"
+mainprefix = "z"
+
+[version]
+path = "addons/main/script_version.hpp"
+git_hash = 0
+
+[files]
+include = [
+    "mod.cpp",
+    "meta.cpp",
+    "logo_kolmibrem_ca.paa",
+    "LICENSE.md",
+    "README.md",
+    "THIRD-PARTY-NOTICES.md",
+]
+exclude = []
+
+[hemtt.release]
+folder = "kolmipilot's BREM-1"
+
+[properties]
+author = "kolmipilot"
+url = "https://github.com/kolmipilot/kolmibrem"

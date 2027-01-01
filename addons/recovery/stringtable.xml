@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="KOLMIBREM">
+    <Package name="Recovery">
+        <Key ID="STR_KOLMIBREM_Recovery_BoomDown">
+            <English>Crane: lower the boom</English>
+            <Polish>Dźwig: opuść wysięgnik</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_BoomStop">
+            <English>Crane: stop the boom</English>
+            <Polish>Dźwig: zatrzymaj wysięgnik</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_BoomUp">
+            <English>Crane: raise the boom</English>
+            <Polish>Dźwig: podnieś wysięgnik</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_Caught">
+            <English>The load is caught on something. Raise it or turn back</English>
+            <Polish>Ładunek o coś zaczepił. Podnieś go wyżej albo obróć dźwig z powrotem</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_CraneHeavy">
+            <English>Crane: heavy mode (blade down, no driving)</English>
+            <Polish>Dźwig: tryb ciężki (lemiesz w ziemi, bez jazdy)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_CraneOff">
+            <English>Crane: fold</English>
+            <Polish>Dźwig: złóż</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_CraneOn">
+            <English>Crane: normal mode</English>
+            <Polish>Dźwig: tryb zwykły</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_CraneSpeed">
+            <English>Speed with a load on the crane (km/h)</English>
+            <Polish>Prędkość z ładunkiem na dźwigu (km/h)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_CraneSpeed_Tooltip">
+            <English>Limit for the driver while a load hangs on the crane</English>
+            <Polish>Ograniczenie dla kierowcy, gdy ładunek wisi na dźwigu</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_DisplayName">
+            <English>Recovery</English>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_Hitch">
+            <English>Tow: hitch to the rear</English>
+            <Polish>Holowanie: podepnij z tyłu</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_Hitched">
+            <English>Hitched: %1</English>
+            <Polish>Zaczepiono: %1</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_HoistDown">
+            <English>Crane: lower the hook</English>
+            <Polish>Dźwig: opuść hak</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_HoistStop">
+            <English>Crane: stop the hook</English>
+            <Polish>Dźwig: zatrzymaj hak</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_HoistUp">
+            <English>Crane: raise the hook</English>
+            <Polish>Dźwig: podnieś hak</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_Hook">
+            <English>Crane: hook up the load</English>
+            <Polish>Dźwig: podepnij ładunek</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_Hooked">
+            <English>Hooked up: %1, %2 t</English>
+            <Polish>Podpięto: %1, %2 t</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_KeyBoomDown">
+            <English>Lower the boom (hold)</English>
+            <Polish>Opuść wysięgnik (przytrzymaj)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_KeyBoomUp">
+            <English>Raise the boom (hold)</English>
+            <Polish>Podnieś wysięgnik (przytrzymaj)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_KeyBoom_Tooltip">
+            <English>A higher boom reaches less far</English>
+            <Polish>Wyżej podniesiony wysięgnik sięga bliżej</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_KeyDown">
+            <English>Lower / winch out (hold)</English>
+            <Polish>Opuść / popuść (przytrzymaj)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_KeyLeft">
+            <English>Turn the crane left (hold)</English>
+            <Polish>Obróć dźwig w lewo (przytrzymaj)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_KeyRight">
+            <English>Turn the crane right (hold)</English>
+            <Polish>Obróć dźwig w prawo (przytrzymaj)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_KeyTurn_Tooltip">
+            <English>The crane turns a full circle to each side once the boom is up</English>
+            <Polish>Dźwig obraca się o pełny krąg w każdą stronę, gdy wysięgnik jest podniesiony</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_KeyUp">
+            <English>Raise / winch in (hold)</English>
+            <Polish>Podnieś / wciągaj (przytrzymaj)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_Key_Tooltip">
+            <English>Moves the hook of the crane, or the winch when the crane is folded. Ctrl and the mouse wheel move the hook in small steps</English>
+            <Polish>Rusza hakiem dźwigu, a przy złożonym dźwigu wyciągarką. Ctrl i kółko myszy ruszają hakiem małymi krokami</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_Lost">
+            <English>The load has come off</English>
+            <Polish>Ładunek się odczepił</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_MaxLoad">
+            <English>Load in normal mode (t)</English>
+            <Polish>Udźwig w trybie zwykłym (t)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_MaxLoadHeavy">
+            <English>Load in heavy mode (t)</English>
+            <Polish>Udźwig w trybie ciężkim (t)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_MaxLoadHeavy_Tooltip">
+            <English>Heaviest load with the blade in the ground</English>
+            <Polish>Najcięższy ładunek z lemieszem w ziemi</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_MaxLoad_Tooltip">
+            <English>Heaviest load the crane lifts while the vehicle can drive</English>
+            <Polish>Najcięższy ładunek, który dźwig podnosi, gdy pojazd może jeździć</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_SpadeDown">
+            <English>Lower the blade</English>
+            <Polish>Opuść lemiesz</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_SpadeUp">
+            <English>Raise the blade</English>
+            <Polish>Podnieś lemiesz</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_TooHeavy">
+            <English>The load weighs %1 t. In normal mode the crane lifts %2 t, use the heavy mode</English>
+            <Polish>Ładunek waży %1 t. W trybie zwykłym dźwig podnosi %2 t, użyj trybu ciężkiego</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_TooHeavy_Heavy">
+            <English>The load weighs %1 t. The crane lifts %2 t</English>
+            <Polish>Ładunek waży %1 t. Dźwig podnosi %2 t</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_TooHigh">
+            <English>The load is too high for the crane</English>
+            <Polish>Ładunek jest za wysoki dla dźwigu</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_TowSpeed">
+            <English>Towing speed (km/h)</English>
+            <Polish>Prędkość holowania (km/h)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_TowSpeed_Tooltip">
+            <English>Limit for the driver while a vehicle is hitched</English>
+            <Polish>Ograniczenie dla kierowcy, gdy pojazd jest zaczepiony</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_TurnLeft">
+            <English>Crane: turn left</English>
+            <Polish>Dźwig: obróć w lewo</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_TurnRight">
+            <English>Crane: turn right</English>
+            <Polish>Dźwig: obróć w prawo</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_TurnStop">
+            <English>Crane: stop turning</English>
+            <Polish>Dźwig: zatrzymaj obrót</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_Unhitch">
+            <English>Tow: unhitch</English>
+            <Polish>Holowanie: odepnij</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_Unhook">
+            <English>Crane: unhook the load</English>
+            <Polish>Dźwig: odepnij ładunek</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_WinchAttach">
+            <English>Attach the winch cable</English>
+            <Polish>Podepnij linę wyciągarki</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_WinchDetach">
+            <English>Winch: detach the cable</English>
+            <Polish>Wyciągarka: odepnij linę</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_WinchDrop">
+            <English>Put the winch cable back</English>
+            <Polish>Odłóż linę wyciągarki</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_WinchIn">
+            <English>Winch: pull in</English>
+            <Polish>Wyciągarka: wciągaj</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_WinchOut">
+            <English>Winch: let out</English>
+            <Polish>Wyciągarka: popuść</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_WinchReach">
+            <English>Length of the winch cable (m)</English>
+            <Polish>Długość liny wyciągarki (m)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_WinchReach_Tooltip">
+            <English>The real vehicle carries 200 m</English>
+            <Polish>Prawdziwy pojazd ma 200 m</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_WinchSpeed">
+            <English>Winch speed (m/s)</English>
+            <Polish>Prędkość wyciągarki (m/s)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_WinchSpeed_Tooltip">
+            <English>How fast the main winch pulls in</English>
+            <Polish>Jak szybko wciąga główna wyciągarka</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_WinchStop">
+            <English>Winch: stop</English>
+            <Polish>Wyciągarka: stop</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Recovery_WinchTake">
+            <English>Take the winch cable</English>
+            <Polish>Weź linę wyciągarki</Polish>
+        </Key>
+    </Package>
+</Project>

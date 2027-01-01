@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="KOLMIBREM">
+    <Package name="Vehicle">
+        <Key ID="STR_KOLMIBREM_Vehicle_BREM1">
+            <English>BREM-1</English>
+            <Polish>BREM-1</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Vehicle_BREM1_Camo">
+            <English>BREM-1 (Camouflage)</English>
+            <Polish>BREM-1 (kamuflaż)</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Vehicle_Camo">
+            <English>Three-colour camouflage</English>
+            <Polish>Kamuflaż trójbarwny</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Vehicle_Commander">
+            <English>Commander</English>
+            <Polish>Dowódca</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Vehicle_DisplayName">
+            <English>Vehicle</English>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Vehicle_Green">
+            <English>Green</English>
+            <Polish>Zielony</Polish>
+        </Key>
+        <Key ID="STR_KOLMIBREM_Vehicle_Mechanic">
+            <English>Mechanic</English>
+            <Polish>Mechanik</Polish>
+        </Key>
+    </Package>
+</Project>

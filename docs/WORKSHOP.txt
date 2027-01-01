@@ -1,0 +1,45 @@
+[h1]kolmipilot's BREM-1[/h1]
+Adds the BREM-1 for OPFOR, the armoured recovery vehicle on the T-72 chassis. Lift, winch, tow and repair damaged vehicles.
+
+[h2]Features[/h2]
+[list]
+[*]BREM-1 in green and three-colour camouflage, made from scratch, with one cabin for driver, commander and mechanic
+[*]Crane that turns left and right a full circle and takes the load with it
+[*]Lifts up to 12 t while driving and up to 19 t with the blade down
+[*]Main winch with a 200 m cable
+[*]Towing with a tow bar
+[*]Repair vehicle, with spare tracks and wheels if you use ACE
+[*]12.7 mm NSVT and smoke launchers
+[/list]
+
+[h2]How to use it[/h2]
+[list]
+[*]Find it in Eden or Zeus under OPFOR, CSAT, Tanks
+[*]Use the ACE self interaction menu, or the action menu (mouse wheel) without ACE
+[*]Hold Home or End to turn the crane, Insert or Delete to move the boom
+[*]Hold Page Up or Page Down to move the hook or the winch, Ctrl and mouse wheel for small steps
+[*]The NSVT fires only while the commander is turned out
+[/list]
+
+[h2]Required mods[/h2]
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=450814997]CBA_A3[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=463939057]ACE3[/url] (optional)
+[/list]
+
+[h2]Known limits[/h2]
+[list]
+[*]Not yet tested with several players.
+[*]Tanks are too heavy for the crane, as for the real one. Winch or tow them, or raise the limit in the settings.
+[*]Loads are moved by scripts and not by the ropes of the engine, because those turned vehicles over.
+[/list]
+
+[h2]Links[/h2]
+[list]
+[*][url=https://github.com/kolmipilot/kolmibrem]Source code, guide and bug reports on GitHub[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3865304707]kolmipilot's Combat Engineering Vehicles, a pack with this vehicle and three others. You need either the pack or this mod, not both[/url]
+[/list]
+
+[h2]Credits and license[/h2]
+Model and textures by kolmipilot.
+Licensed under APL-ND. Do not reupload.

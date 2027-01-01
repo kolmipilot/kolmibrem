@@ -1,0 +1,11 @@
+PREP(applyHit);
+PREP(ejectSmokeCaps);
+PREP(getAmmoData);
+PREP(getWholeDamage);
+PREP(handleDamage);
+PREP(handleHitPart);
+PREP(holdFire);
+PREP(moveSmokeCaps);
+PREP(setWholeDamage);
+PREP(updateSmokeCaps);
+PREP(woundUnit);

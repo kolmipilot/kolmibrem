@@ -1,0 +1,13 @@
+author = "kolmipilot";
+name = "kolmipilot's BREM-1";
+description = "kolmipilot's BREM-1 - Version TMP_VERSION";
+overview = "";
+overviewPicture = "logo_kolmibrem_ca.paa";
+picture = "logo_kolmibrem_ca.paa";
+logo = "logo_kolmibrem_ca.paa";
+logoOver = "logo_kolmibrem_ca.paa";
+logoSmall = "logo_kolmibrem_ca.paa";
+tooltip = "kolmipilot's BREM-1";
+tooltipOwned = "kolmipilot's BREM-1 Owned";
+actionName = "GitHub";
+action = "https://github.com/kolmipilot/kolmibrem";
