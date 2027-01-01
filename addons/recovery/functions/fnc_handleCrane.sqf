@@ -32,12 +32,12 @@ private _setSpade = {
 private _setTurn = {
     params ["_phase"];
     _vehicle setVariable [QGVAR(turnTo), _phase, true];
-    _vehicle animateSource ["crane_turn", _phase];
+    _vehicle animateSource ["crane_turn", _phase, [LOADED_SPEED, 1] select (isNull (_vehicle getVariable [QGVAR(load), objNull]))];
 };
 private _setBoom = {
     params ["_phase"];
     _vehicle setVariable [QGVAR(boomTo), _phase, true];
-    _vehicle animateSource ["boom", _phase];
+    _vehicle animateSource ["boom", _phase, [LOADED_SPEED, 1] select (isNull (_vehicle getVariable [QGVAR(load), objNull]))];
 };
 private _mode = _vehicle getVariable [QGVAR(mode), CRANE_OFF];
 private _load = _vehicle getVariable [QGVAR(load), objNull];
@@ -102,6 +102,9 @@ switch (_action) do {
         _vehicle setVariable [QGVAR(loadPoint), _point, true];
         _vehicle setVariable [QGVAR(loadTurn), _turn, true];
         _vehicle setVariable [QGVAR(load), _load, true];
+        // What still moves goes on at the speed for a load
+        [_vehicle getVariable [QGVAR(turnTo), 0]] call _setTurn;
+        [_vehicle getVariable [QGVAR(boomTo), BOOM_PHASE]] call _setBoom;
         [_vehicle, QGVAR(hoist), _length min HOIST_MAX, HOIST_SPEED, _length min HOIST_MAX] call FUNC(setLength);
         [_vehicle, _load, true] call FUNC(connect);
         [LSTRING(Hooked), [getText (configOf _load >> "displayName"), round (getMass _load / 100) / 10]] call _notify;

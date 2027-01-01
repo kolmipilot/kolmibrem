@@ -149,7 +149,7 @@ T_finish = {
     ["turns the crane to the right", [{call T_turn > 0.25}, 30] call T_wait] call T_check;
     [T_vehicle, "turnStop"] call T_run;
     [T_vehicle, "boomDown"] call T_run;
-    ["lowers the boom, but not onto the roof", [{call T_boom < 0.42}, 8] call T_wait && {sleep 2; call T_boom > 0.39}] call T_check;
+    ["lowers the boom, but not onto the roof", [{call T_boom < 0.5}, 8] call T_wait && {sleep 2; call T_boom > 0.47}] call T_check;
     [T_vehicle, "boomUp"] call T_run;
     ["raises the boom", [{call T_boom > 0.6}, 8] call T_wait] call T_check;
     [T_vehicle, "boomStop"] call T_run;

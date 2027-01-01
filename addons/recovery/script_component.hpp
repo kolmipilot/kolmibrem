@@ -23,12 +23,13 @@
 #define SPADE_LIFT_MAX 0.45 // Metres the blade can push the bow up
 
 #define BOOM_PHASE 0.615 // Working position, 40 degrees over its rest. 1 is 65 degrees
-#define BOOM_LOW 0.4 // 26 degrees. Below this the crane does not turn, the boom would go through the roof and the machine gun
+#define BOOM_LOW 0.48 // 31 degrees. Below this the crane does not turn, the boom would go through the cupolas and the machine gun
 #define CRANE_LEFT (-1) // Phases of the animation source crane_turn: one full turn to each side
 #define CRANE_RIGHT 1
 #define CRANE_STOWED 0.002 // Phase from the rest within which the boom can come down
 #define CRANE_ACTIONS ["craneOn", "craneHeavy", "craneOff", "hook", "unhook", "hoistUp", "hoistDown", "hoistStop", "turnLeft", "turnRight", "turnStop", "boomUp", "boomDown", "boomStop"]
 #define FOLD_TIME 90 // Seconds the crane has at most to turn back before it folds
+#define LOADED_SPEED 0.5 // The crane turns and lifts its boom this much slower with a load on the hook
 #define BOOM_MAX_DAMAGE 0.9 // From here on the boom does not move
 
 // All lengths change evenly from one value to another: [from, start time, to, metres per second]
@@ -36,8 +37,8 @@
 #define HOIST_REST 1.5
 #define HOIST_MAX 7
 #define HOIST_STEP 0.3 // For one notch of the mouse wheel
-#define HOIST_SPEED 0.4 // Metres per second
-#define HOIST_SPEED_HEAVY 0.2
+#define HOIST_SPEED 0.8 // Metres per second
+#define HOIST_SPEED_HEAVY 0.4
 #define HOOK_HEIGHT 0.95 // Height of the hook block
 #define CAUGHT_LAG 1.2 // A load this many metres behind the hook hangs on something, and the crane stops turning
 #define SLING_HEIGHT 0.35 // From the hook to the top of the load

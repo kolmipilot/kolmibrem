@@ -42,6 +42,8 @@ This draft becomes the project's source of truth once kolmipilot approves it. Ta
 
 **[Proposed]** Everything is modelled from scratch. Two paints: green and three-colour camouflage. Selections `camo_hull`, `camo_super`, `camo_crane` and `camo_gear`. The labels in the cabin are Russian.
 
+**Seats and windows.** The driver sits in the centre line. The window is at roof level on the top edge of the glacis, as on the real vehicle. The windows of commander and mechanic are about 0.25 m above the roof, so both look over the driver. Every window must show the horizon and the ground ahead, and nothing may stand where the legs and the hands of the crew are.
+
 ## 4. Architecture
 
 Prefix `z\kolmibrem`, HEMTT and CBA, laid out like the Hercules mod, from which the recovery code was taken over.
@@ -61,8 +63,8 @@ All **[Proposed]**. The numbers are at the top of `addons/recovery/script_compon
 
 | Part | Behaviour |
 |---|---|
-| Crane, turning | Animation source `crane_turn`, -1 is a full circle to the left and 1 to the right, 6 degrees per second. Only with the boom up, above phase 0.4. |
-| Crane, boom | Animation source `boom`, 0 folded, 0.615 working position (40 degrees), 1 is 65 degrees. While the crane is on it goes down only to 0.4. |
+| Crane, turning | Animation source `crane_turn`, -1 is a full circle to the left and 1 to the right, 18 degrees per second, 9 with a load, so from the rest to the front it takes 10 seconds (kolmipilot, 2027-01-01: the first version with 30 seconds was far too slow). Only with the boom up, above phase 0.48. |
+| Crane, boom | Animation source `boom`, 0 folded, 0.615 working position (40 degrees), 1 is 65 degrees. While the crane is on it goes down only to 0.48. |
 | Crane, folding | Turns back first, then lays the boom down. |
 | Crane, normal mode | Up to 12 t (setting). Speed limit 12 km/h with a load (setting). |
 | Crane, heavy mode | The blade goes into the ground and the vehicle is held in place. Up to 19 t (setting). |

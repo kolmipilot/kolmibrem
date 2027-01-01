@@ -665,19 +665,19 @@ class CfgVehicles {
         class AnimationSources {
             class boom {
                 source = "user";
-                animPeriod = 14;
+                animPeriod = 6; // The recovery addon moves it at half the speed with a load
                 initPhase = 0;
                 sound = "ServoRampSound_2";
                 soundPosition = "boom_axis";
             };
             class crane_turn { // 1 is a full turn to the right, -1 a full turn to the left
                 source = "user";
-                animPeriod = 60; // 6 degrees per second. The recovery addon sets the phase itself while somebody turns the crane
+                animPeriod = 20; // 18 degrees per second, half of it with a load. The recovery addon sets the phase itself while somebody turns the crane
                 initPhase = 0;
             };
             class spade {
                 source = "user";
-                animPeriod = 6;
+                animPeriod = 3;
                 initPhase = 0;
                 sound = "ServoRampSound_2";
                 soundPosition = "spade_axis";
